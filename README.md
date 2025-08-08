@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi, I’m Jack👋
+
+Education
+- Currently a student at Pace University pursuing a Bachelor of Science in Computer Science. 
+- A.A.S Interactive Technologies, Computer Animation & Game Design
+
+Interests
+- Ice Hockey
+- Gaming
+- Cooking
+- Astrophysics
 
 <!--
 **jackpsmith-git/jackpsmith-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
